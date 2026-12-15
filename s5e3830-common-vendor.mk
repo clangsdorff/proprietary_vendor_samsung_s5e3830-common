@@ -218,4 +218,5 @@ PRODUCT_PACKAGES += \
     tzts_daemon \
     vendor.samsung.hardware.security.fkeymaster-service \
     wlbtd \
-    wvkprov
+    wvkprov \
+    lib_SoundAlive_play_plus_ver400
